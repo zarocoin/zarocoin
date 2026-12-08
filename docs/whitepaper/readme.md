@@ -112,12 +112,12 @@ Every ZARO that exists is in one of two categories:
 
 In July 2025 the founder purchased 195,000,000 ZARO from the company treasury via an on-chain OTC transaction at the same per-token price as the public Uniswap pool — 3.9 ETH paid directly to the treasury wallet in exchange. Both legs of the transaction are independently verifiable on Etherscan.
 
-In December 2025, a malware attack drained the founder's wallet and a portion of the company treasury. The contract is renounced — no replacement tokens could be minted. Total supply remained at 1,000,000,000 throughout. The founder used his own money to reacquire ZARO from the Uniswap pool and to settle directly with original buyers over December 2025 – February 2026, via two parallel paths:
+In December 2025, a malware attack drained the founder's wallet and a portion of the company treasury. The contract is renounced: no replacement tokens could be minted. Total supply remained at 1,000,000,000 throughout. The founder used his own money to reacquire ZARO from the Uniswap pool and to settle directly with original buyers over December 2025 to February 2026, via two parallel paths:
 
-- **Path 1 — Direct settlements:** original buyers were offered settlement at their original USD purchase price.
-- **Path 2 — Open-market purchases:** on-chain purchases through the public Uniswap pool, at prevailing market prices, on the same access any other buyer had.
+- **Path 1, Direct settlements:** original buyers were offered settlement at their original USD purchase price.
+- **Path 2, Open-market purchases:** on-chain purchases through the public Uniswap pool, at prevailing market prices, on the same access any other buyer had.
 
-The supply that was stolen was reacquired. The founder's original 195M position — already paid for once at launch — was paid for again during the response. Some tokens were paid for twice (original purchase + settlement). The result is that **outside the 300M LP that has been mathematically untouchable since launch, every ZARO currently held by the company or the founder was paid for through capital deployed at market or original-buyer prices**.
+The supply that was stolen was reacquired. The founder's original 195M position, already paid for once at launch, was paid for again during the response. Some tokens were paid for twice (original purchase + settlement). The result is that **outside the 300M LP that has been mathematically untouchable since launch, every ZARO currently held by the company or the founder was paid for through capital deployed at market or original-buyer prices**.
 
 Full record: https://www.zarocoin.xyz/verify
 

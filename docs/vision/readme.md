@@ -84,7 +84,7 @@ Live circulating-supply data: [CoinGecko](https://www.coingecko.com/en/coins/zar
 
 ## 7. December 2025 Incident
 
-In December 2025, the founder's wallet and a portion of the company treasury were compromised through malware (detail at https://www.zarocoin.xyz/verify). The renounced contract, the 255-year LP lock, and the bridge backing were not affected — the structural defenses were not the breach point. A third-party forensic investigation was conducted by [Collisionless Global Technology Services Inc.](https://www.collisionless.io) and is published in full. The founder used his own money to reacquire ZARO from the Uniswap pool and to settle directly with original buyers over December 2025 – February 2026. The stolen supply was reacquired.
+In December 2025, the founder's wallet and a portion of the company treasury were compromised through malware (detail at https://www.zarocoin.xyz/verify). The renounced contract, the 255-year LP lock, and the bridge backing were not affected: the structural defenses were not the breach point. A third-party forensic investigation was conducted by [Collisionless Global Technology Services Inc.](https://www.collisionless.io) and is published in full. The founder used his own money to reacquire ZARO from the Uniswap pool and to settle directly with original buyers over December 2025 to February 2026. The stolen supply was reacquired.
 
 The renounced contract did not allow a single new token to be minted during or after the incident.
 
