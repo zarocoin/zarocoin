@@ -44,7 +44,7 @@ The details of what came next, the forensic engagement, the Public Security Advi
 
 ## The Lock
 
-The same hacker from December also drained the treasury and took over the liquidity lock, which was useless to him.
+The same hacker from December also drained the treasury wallets to sell into the liquidity, and walked away with a copy of my data. I know it was him because he got the deployer wallet from the same Google Drive he had hacked. He kept brute-forcing it until he got in, then took over the liquidity lock and walked away with a copy of the lock too. In the end, the lock was useless to him.
 
 ## What Changed
 
