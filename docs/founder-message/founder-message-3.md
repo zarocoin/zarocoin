@@ -22,7 +22,7 @@ The big chunk was lost before I caught up. Then the bridged ZARO in my wallets o
 
 A friend comes over. He helps me think. He helps me regroup. I'm shivering.
 
-The liquidity lock held exactly as it was built, and nothing was taken from the locked liquidity. What he drained was the treasury, a very large amount of ZARO I kept outside the lock. The contract stayed renounced, and the stolen keys gave him no power to create more ZARO. Splitting the treasury and my own holdings across more than ten wallets, each kept without gas, meant he had to fund every wallet before he could move anything, and each of those steps set off my notifications. The ZARO locked on Ethereum to back the bridge was not touched. What failed was my own machine.
+Nothing was taken from the locked liquidity contract itself, but he swapped massive amounts of ZARO from the treasury into the liquidity pool, which drained nearly all the ETH out of that pool. The treasury was a very large amount of ZARO I kept outside the lock. The contract stayed renounced, and the stolen keys gave him no power to create more ZARO. Splitting the treasury and my own holdings across more than ten wallets, each kept without gas, meant he had to fund every wallet before he could move anything, and each of those steps set off my notifications. The ZARO locked on Ethereum to back the bridge was not touched. What failed was my own machine.
 
 What I didn't anticipate was a Trojan horse. The breach didn't come through the wallet infrastructure. It came through malware, delivered as a beautiful website pretending to be an AI tool. The vector was a door I'd opened myself, on my own machine, because the wrapping looked legitimate.
 
