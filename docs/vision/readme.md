@@ -74,7 +74,7 @@ Every ZARO that exists is in one of two categories:
 
 2. **Acquired through market-price transactions (~700,000,000 ZARO)** — distributed across many wallets including the company and the founder. Every wallet in this category holds supply that was paid for at the same per-token price publicly available on the Uniswap pool.
 
-**The entire non-locked supply of ZARO has been paid for, in some cases twice.** After the December 2025 incident, the founder used his own money to reacquire ZARO from the Uniswap pool and to settle directly with original buyers. The founder's original 195M OTC position (acquired July 2025) was already paid for once at launch and paid for again during the response. See https://www.zarocoin.xyz/verify for the full record.
+**The entire non-locked supply of ZARO has been paid for, in some cases twice.** After the December 2025 incident, the founder used his own money to reacquire ZARO from the Uniswap pool, and made a one-time personal offer on X, later closed, to buy ZARO from people who wanted to sell at the price they had paid. The founder's original 195M OTC position (acquired July 2025) was already paid for once at launch and paid for again during the response. See https://www.zarocoin.xyz/verify for the full record.
 
 The company does not sell ZARO. Holdings are not deployed for market-making or price activity.
 
