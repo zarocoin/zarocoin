@@ -42,17 +42,9 @@ In the weeks that followed, I bought that ZARO back out of the pool myself, with
 
 The details of what came next, the forensic engagement, the Public Security Advisory, the hardware wallet custody, are documented on the [/verify page](https://www.zarocoin.xyz/verify) on zarocoin.xyz.
 
-## September 2026: The Lock
+## The Lock
 
-In September 2026, someone used a compromised copy of the old deployer wallet's key to take over ownership of the UNCX liquidity lock. That wallet was the lock's owner. It is the same lock I mention above, the one set in June 2025 to run until 2281.
-
-Everything I've seen points to the same attacker as in December, and to one continuous operation from December 2025 to September 2026.
-
-Taking over the lock changed whose name is on it. It did not change the date. The unlock date is still in 2281, the lock contract lets the owner only push that date later, and nothing can be withdrawn until it passes.
-
-The token contract was not part of it, either time. It is renounced. The minter and admin roles have no members, so a stolen key cannot create new ZARO or change the supply. The supply is fixed at one billion ZARO, and anyone can check that on Etherscan.
-
-I'm putting all of this on the record myself because I believe crypto should be cleaner, and that starts with telling the story openly, including the parts that are uncomfortable.
+The same hacker from December also drained the treasury and took over the liquidity lock, which was useless to him.
 
 ## What Changed
 
