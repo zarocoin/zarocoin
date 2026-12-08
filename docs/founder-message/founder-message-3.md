@@ -44,7 +44,7 @@ The details of what came next, the forensic engagement, the Public Security Advi
 
 ## The Lock
 
-The same hacker from December got access to the files on my PC, and from there he reached my wallets, some holding keys and some holding ZARO, which he sold into the liquidity pool. He took over the liquidity lock, which was useless to him, and walked away with a copy of my data and a copy of the lock.
+On December 11, he hacked in with a Trojan horse, got access to my PC, reached my wallets, drained them, stole the key, and left.
 
 ## What Changed
 
