@@ -1,6 +1,6 @@
-# ZaroVerse® Trademarks & Copyright
+# ZaroVerse™ Trademarks & Copyright
 
-This directory documents all **registered and pending intellectual property filings** related to the ZaroVerse ecosystem — including trademarks, copyrights, and corporate registration proofs.
+This directory documents all **pending intellectual property filings** related to the ZaroVerse ecosystem — including trademarks, copyrights, and corporate registration proofs.
 
 ---
 
@@ -15,37 +15,34 @@ Incorporated in the **British Virgin Islands**
 
 ---
 
-## ® Trademark Filings (USPTO)
+## ™ Trademark Filings (USPTO)
 
 All trademarks are filed with the **United States Patent and Trademark Office (USPTO)** and owned by **ZaroVerse Ltd.**  
-Full PDF copies of each official application are stored in this folder for verification.
+PDF copies of the original applications for the first four marks are stored in this folder; each serial number links to its live USPTO record.
 
-| Mark (as filed) | Serial No. | Filing Date | Classes | Summary | Link |
-|---|---|---:|---|---|---|
-| **ZARO** (expanded word mark) | 99560297 | Dec 22, 2025 | 009, 014, 016, 018, 025, 028, 035 | Expanded lifestyle + digital coverage (downloadables/virtual goods; jewelry/watches; stationery/printed; bags; apparel; toys; retail services). | [View PDF](https://github.com/zarocoin/zarocoin/blob/main/docs/trademarks/99560297.pdf) |
-| **ZARO** (word mark) | 99430044 | Oct 6, 2025 | 025, 028 | Apparel (T-shirts, hoodies, headwear, socks, jackets) and toys (stuffed plush, dolls, action figures). | [View PDF](https://github.com/zarocoin/zarocoin/blob/main/docs/trademarks/99430044.pdf) |
-| **ZARO** (logo / word + design) | 99560882 | Dec 22, 2025 | 014, 016, 018, 025, 028, 035 | Stylized “ZARO” with bear-head outline (logo) covering jewelry/watches, print/stationery, bags, apparel, toys, and retail services. | [View PDF](https://github.com/zarocoin/zarocoin/blob/main/docs/trademarks/99560882.pdf) |
-| **ZARO** (mascot design only) | 99561287 | Dec 22, 2025 | 016, 025, 028, 035, 041 | Visual character (no wording) covering print/stickers, apparel, toys/plush/figures, retail services, and animation/multimedia entertainment production. | [View PDF](https://github.com/zarocoin/zarocoin/blob/main/docs/trademarks/99561287.pdf) |
-| **ZAROVERSE** | 99429950 | Oct 6, 2025 | 009, 025, 028, 041 | Downloadable games/digital goods, apparel, toys, and entertainment media production. | [View PDF](https://github.com/zarocoin/zarocoin/blob/main/docs/trademarks/99429950.pdf) |
-| **MEMEWARS** | 99421637 | Sep 30, 2025 | 009, 025, 028, 041 | Video games (downloadable/online), clothing, toys, multimedia entertainment. | [View PDF](https://github.com/zarocoin/zarocoin/blob/main/docs/trademarks/99421637.pdf) |
-| **ZAROVERSE MEMEWARS** | 99421352 | Sep 30, 2025 | 009, 028, 041 | Downloadable games/software, toys/plush, animation production and online competitions. | [View PDF](https://github.com/zarocoin/zarocoin/blob/main/docs/trademarks/99421352.pdf) |
-| **ZaroLand** | 99560250 | Dec 22, 2025 | 025, 041 | Park destination brand covering apparel + amusement/theme park and recreational services. | [View PDF](https://github.com/zarocoin/zarocoin/blob/main/docs/trademarks/99560250.pdf) |
-| **ARC-7** | 99561525 | Dec 22, 2025 | 009, 016, 025, 028, 035, 041 | Character/brand name covering downloadable/virtual goods + print + apparel + toys + retail services + animation/multimedia entertainment production. | [View PDF](https://github.com/zarocoin/zarocoin/blob/main/docs/trademarks/99561525.pdf) |
+| Mark (as filed) | Serial No. | Filing Date | Classes | Summary | Status | Link |
+|---|---|---:|---|---|---|---|
+| **ZARO** (mascot design only) | [99561287](https://tsdr.uspto.gov/statusview/sn99561287) | Dec 22, 2025 | 016, 025, 028, 035, 041 | Visual character (no wording) covering print/stickers, apparel, toys/plush/figures, retail services, and animation/multimedia entertainment production. | Allowed, pending | [View PDF](https://github.com/zarocoin/zarocoin/blob/main/docs/trademarks/99561287.pdf) |
+| **ZAROVERSE** | [99429950](https://tsdr.uspto.gov/statusview/sn99429950) | Oct 6, 2025 | 009, 025, 028, 041 | Downloadable games/digital goods, apparel, toys, and entertainment media production. | Published, pending | [View PDF](https://github.com/zarocoin/zarocoin/blob/main/docs/trademarks/99429950.pdf) |
+| **ZaroLand** | [99560250](https://tsdr.uspto.gov/statusview/sn99560250) | Dec 22, 2025 | 025, 041 | Park destination brand covering apparel + amusement/theme park and recreational services. | Allowed, pending | [View PDF](https://github.com/zarocoin/zarocoin/blob/main/docs/trademarks/99560250.pdf) |
+| **ARC-7** | [99561525](https://tsdr.uspto.gov/statusview/sn99561525) | Dec 22, 2025 | 009, 016, 025, 028, 035, 041 | Character/brand name covering downloadable/virtual goods + print + apparel + toys + retail services + animation/multimedia entertainment production. | Allowed, pending | [View PDF](https://github.com/zarocoin/zarocoin/blob/main/docs/trademarks/99561525.pdf) |
+| **ZARO THE YELLOW PRIME** | [99920002](https://tsdr.uspto.gov/statusview/sn99920002) | Jul 2, 2026 | 028 | Collectible toy figures, action figures, modeled plastic toy figurines, stuffed and plush toys, dolls, and bobblehead dolls. | Published 8 Dec 2026, pending | [USPTO record](https://tsdr.uspto.gov/statusview/sn99920002) |
+| **THE YELLOW SPARK** | [99920046](https://tsdr.uspto.gov/statusview/sn99920046) | Jul 2, 2026 | 009, 016 | Downloadable electronic books and audio books in the field of fiction, audiovisual recordings featuring music and animation, and printed fiction books, storybooks, and children's books. | Published 3 Nov 2026, pending | [USPTO record](https://tsdr.uspto.gov/statusview/sn99920046) |
 
-> Notes:
-> - Some marks have **multiple filings** (e.g., **ZARO** word mark vs **ZARO logo** vs **ZARO mascot design**) to strengthen protection across both *names* and *visual identity*.
-> - All filings above are currently **pending** unless/ until updated with registration status.
+> Note: All filings above are currently **pending** unless/ until updated with registration status.
 
 ---
 
-## © Copyright Registrations
+## © Copyright
+
+Copyright registration for the ZARO character and the ZaroVerse story and lore is pending. All ZaroVerse artwork, characters and story content are the property of ZaroVerse Ltd.
 
 ### ZARO Character
 
 **What:** Visual character artwork, animation model, and narrative identity of ZARO  
 **Type:** Artistic/visual character work  
 **Jurisdiction:** United States Copyright Office  
-**Status:** Officially registered (certificate pending issuance)  
+**Status:** Pending  
 **Registrant:** ZaroVerse Ltd. (BVI)  
 **First Publication:** June 2025  
 
@@ -59,7 +56,7 @@ Full PDF copies of each official application are stored in this folder for verif
 **What:** Narrative text, lore bible, chapter prose, and canon snapshot for the ZaroVerse universe  
 **Type:** Literary / fictional narrative work  
 **Jurisdiction:** United States Copyright Office  
-**Status:** Registered  
+**Status:** Pending  
 **Registrant:** ZaroVerse Ltd. (BVI)  
 **Scope:** Chapter 1 source text, book outline, combined lore bible, canon snapshot, and all derivative world-building material  
 
@@ -70,7 +67,7 @@ Full PDF copies of each official application are stored in this folder for verif
 
 ### ⚖️ Legal Notice
 
-All marks, logos, and characters referenced herein are either registered or pending trademarks of **ZaroVerse Ltd.**  
+All marks, logos, and characters referenced herein are pending trademarks of **ZaroVerse Ltd.**  
 Unauthorized commercial use, imitation, or misrepresentation of these assets is strictly prohibited.  
 Community remixing and cultural participation are encouraged under open-culture terms defined in the **Creator Guidelines**.
 
