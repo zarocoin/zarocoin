@@ -13,7 +13,7 @@ This repository is the canonical source of truth for the ZARO token. All contrac
 
 - A fixed-supply digital collectible
 - Renounced contract — owner is the zero address
-- Liquidity permanently locked or burned on every chain
+- The large majority of Ethereum liquidity is locked at UNCX until 2281
 - The company does not sell ZARO; trading occurs only via third-party DEXes
 
 ### 1.1 Key Properties
@@ -24,7 +24,7 @@ This repository is the canonical source of truth for the ZARO token. All contrac
 - ✅ No presale
 - ✅ No team or advisor allocation
 - ✅ No VC allocation
-- ✅ Initial liquidity provided and locked for 255 years at UNCX (Ethereum)
+- ✅ Initial Ethereum liquidity provided and locked at UNCX until 2281
 - ✅ Ownership of the token contract renounced
 - ✅ Based on Thirdweb's audited `TokenERC20` implementation (OpenZeppelin-based)
 
@@ -168,6 +168,32 @@ These are the **official, canonical external links** for ZARO Coin.
 
 ---
 
+## Official contracts and bridge origin proof
+
+ZARO starts on Ethereum. The Base, BNB Chain and Solana tokens are bridged versions of the Ethereum token. These are the only official ZARO contracts.
+
+| Chain | Contract | Type | Explorer |
+|---|---|---|---|
+| Ethereum | `0xc311FD6DA9686507F33991543d8158EF5FaDd5E7` | Origin ERC-20 | https://etherscan.io/token/0xc311FD6DA9686507F33991543d8158EF5FaDd5E7 |
+| Base | `0x1d4CeA73e212829d06B9a774d2e06be9DEe5AAB0` | OP Stack Standard Bridge token | https://basescan.org/token/0x1d4CeA73e212829d06B9a774d2e06be9DEe5AAB0 |
+| BNB Chain | `0xa9D72F6C1490647DF20E8Fad3C136cA6AC42c2fc` | Wormhole (Portal) wrapped token | https://bscscan.com/token/0xa9D72F6C1490647DF20E8Fad3C136cA6AC42c2fc |
+| Solana | `AbzXS6NfGvCtg5B1rqZ1JSfoDHkwTAeEYJkWkHhCe38W` | Wormhole (Portal) wrapped SPL token | https://solscan.io/token/AbzXS6NfGvCtg5B1rqZ1JSfoDHkwTAeEYJkWkHhCe38W |
+
+### Bridge origin proof
+
+Each link opens the bridge's own record showing that the bridged token traces back to the Ethereum contract.
+
+- **Solana:** Wormhole Token Origin Verifier shows the token as a "Wrapped by Portal" token whose original is Zaro Coin (ZARO) on Ethereum, `0xc311FD6DA9686507F33991543d8158EF5FaDd5E7`.
+  https://wormholescan.io/#/developers/tools/token-origin-verifier?chain=1&token=AbzXS6NfGvCtg5B1rqZ1JSfoDHkwTAeEYJkWkHhCe38W
+- **BNB Chain:** Wormhole Token Origin Verifier shows the same original: Zaro Coin (ZARO) on Ethereum, `0xc311FD6DA9686507F33991543d8158EF5FaDd5E7`.
+  https://wormholescan.io/#/developers/tools/token-origin-verifier?chain=4&token=0xa9D72F6C1490647DF20E8Fad3C136cA6AC42c2fc
+- **Base:** The Base token is an OptimismMintableERC20 from the OP Stack Standard Bridge. Its `l1Token()` and `REMOTE_TOKEN()` functions return the Ethereum contract `0xc311FD6DA9686507F33991543d8158EF5FaDd5E7`. Check on BaseScan under "Read Contract", or in the constructor arguments on the "Contract" tab (`_remoteToken`).
+  https://basescan.org/token/0x1d4CeA73e212829d06B9a774d2e06be9DEe5AAB0#readContract
+
+Tokens with the same name or logo on these chains that do not trace back to the Ethereum contract are not official ZARO.
+
+---
+
 ## 4. Contributing
 
 Contributions are accepted from developers (contracts, tools, integrations), artists and animators (mascot art, scenes, stickers), writers and lore builders, game designers, and community organizers.
@@ -182,15 +208,26 @@ Before opening a PR:
 
 ## 5. IP & Legal
 
-**Trademarks (USPTO — pending):** 9 filings covering the ZARO word mark, logo, mascot, ZAROVERSE, MEMEWARS, ZAROVERSE MEMEWARS, ZaroLand, and ARC-7 — across apparel, toys, games, animation, retail, and theme park services. [→ View Trademarks](./docs/trademarks/)
+**Trademarks (USPTO, pending):** ZaroVerse Ltd. (BVI) has filed U.S. trademark applications for its brands and characters. None is registered yet, so ™ is used and ® is not. Status as of 8 December 2026:
 
-**Copyright:** US Copyright registered for the ZARO character (visual + narrative) and the ZaroVerse story/lore (Book 1 — The Yellow Spark). [→ View Trademarks](./docs/trademarks/)
+| Mark | USPTO serial no. | Classes | Status |
+|---|---|---|---|
+| ZaroVerse™ | [99429950](https://tsdr.uspto.gov/statusview/sn99429950) | 9, 25, 28, 41 | Published, pending |
+| ZaroLand™ | [99560250](https://tsdr.uspto.gov/statusview/sn99560250) | 25, 41 | Allowed, pending |
+| Zaro character design (no wording)™ | [99561287](https://tsdr.uspto.gov/statusview/sn99561287) | 16, 25, 28, 35, 41 | Allowed, pending |
+| ARC-7™ | [99561525](https://tsdr.uspto.gov/statusview/sn99561525) | 9, 16, 25, 28, 35, 41 | Allowed, pending |
+| ZARO THE YELLOW PRIME™ | [99920002](https://tsdr.uspto.gov/statusview/sn99920002) | 28 | Published, pending |
+| THE YELLOW SPARK™ | [99920046](https://tsdr.uspto.gov/statusview/sn99920046) | 9, 16 | Published, pending |
+
+® is used only for registered trademarks; ™ indicates a trademark claim. [→ Trademarks folder](./docs/trademarks/)
+
+**Copyright:** Copyright registration for the ZARO character and the ZaroVerse story and lore is pending. All ZaroVerse artwork, characters and story content are the property of ZaroVerse Ltd. [→ View Trademarks](./docs/trademarks/)
 
 **Legal Opinion:** Independent BVI legal opinion by Drew Barnholtz, Esq. (October 2025) concludes that ZARO does not constitute a security under applicable law. [→ View Legal Opinion](./docs/legal/)
 
 **CMY (White) Paper:** Token mechanics, tokenomics, Howey analysis, IP foundation, and the ZaroVerse universe. [→ View CMY (White) Paper](./docs/whitepaper/)
 
-**Structural facts:** Contract fully renounced — owner is the zero address. Ethereum LP locked 255 years via UNCX; old Base Aerodrome LP burned to 0x000…dEaD; active Base pool is Uniswap v3 ZARO/USDC (LP lock pending via UNCX); Solana LP locked with no expiry (Meteora). No controlling entity. No mint function accessible to any human key.
+**Structural facts:** Contract fully renounced — owner is the zero address. Large majority of Ethereum LP locked via UNCX until 2281; old Base Aerodrome LP burned to 0x000…dEaD; active Base pool is Uniswap v3 ZARO/USDC (LP lock pending via UNCX); Solana LP locked with no expiry (Meteora). No controlling entity. No mint function accessible to any human key.
 
 ---
 
