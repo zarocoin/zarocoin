@@ -42,8 +42,6 @@ In the weeks that followed, I bought that ZARO back out of the pool myself, with
 
 The details of what came next, the forensic engagement, the Public Security Advisory, the hardware wallet custody, are documented on the [/verify page](https://www.zarocoin.xyz/verify) on zarocoin.xyz.
 
-## The Lock
-
 On December 11, he hacked in with a Trojan horse, got access to my PC, reached my wallets, drained them, stole the key, and left.
 
 ## What Changed
