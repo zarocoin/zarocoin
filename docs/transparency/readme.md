@@ -10,7 +10,7 @@ Current state is at the top. The full chronological record is below.
 |---|---|
 | Total supply | 1,000,000,000 ZARO — fixed, no mint function |
 | Allocations | None — no presale, no team tokens, no VC round, no vesting schedule of any kind |
-| Permanently locked LP | 300,000,000 ZARO in Uniswap V2 ETH (UNCX, 255-year lock). Base Aerodrome ZARO/WETH LP burned to `0x000…dEaD` — permanent, no unlock possible. Solana LP locked with no expiry (Meteora). |
+| Locked LP | 300,000,000 ZARO in Uniswap V2 ETH (UNCX, locked until 30 June 2281). Base Aerodrome ZARO/WETH LP burned to `0x000…dEaD` (permanent). Solana LP locked with no expiry (Meteora). |
 | Active Base LP | ZARO/USDC 0.01% Uniswap v3 pool on Base (primary trading rail). Aerodrome ZARO/WETH pool active as fallback. |
 | Non-locked supply | ~700,000,000 ZARO — every token acquired through market-price transactions |
 | Pending unlock / vesting cliff | None |
@@ -27,7 +27,7 @@ There are **no allocations**. Every ZARO falls into one of two categories.
 
 | Category | Amount | Notes |
 |---|---|---|
-| Permanently locked LP (Uniswap V2, UNCX 255-year lock) | 300,000,000 | Cannot be withdrawn by anyone — including the company or the founder. [Lock TX →](https://etherscan.io/tx/0xbb17a0d05a167047fb478c9769badaed00fa40e964a54d2917181420d26f4581) |
+| Locked LP (Ethereum Uniswap V2, UNCX, until 30 June 2281) | 300,000,000 | [Lock TX](https://etherscan.io/tx/0xbb17a0d05a167047fb478c9769badaed00fa40e964a54d2917181420d26f4581) |
 | Market-acquired | ~700,000,000 | Held across many wallets. Every token was purchased at the same per-token price publicly available on Uniswap. No free distribution has ever occurred. |
 | Team / VC / presale allocation | 0 | None has ever existed. |
 | **Total supply** | **1,000,000,000** | Fixed. No mint function. |
@@ -50,7 +50,7 @@ Live distribution: [Etherscan holders](https://etherscan.io/token/0xc311FD6DA968
 | Event | Proof |
 |---|---|
 | Ownership renounced | [TX on Etherscan](https://etherscan.io/tx/0x15e4739956e05a80d03cd258eb6a35d7ace2406b7c49a99bc8aa7f7c8fbb3b8a) |
-| LP locked 255 years (UNCX) | [TX on Etherscan](https://etherscan.io/tx/0xbb17a0d05a167047fb478c9769badaed00fa40e964a54d2917181420d26f4581) |
+| LP locked at UNCX until 30 June 2281 | [TX on Etherscan](https://etherscan.io/tx/0xbb17a0d05a167047fb478c9769badaed00fa40e964a54d2917181420d26f4581) |
 | Audit (Thirdweb ERC-20, OpenZeppelin) | [Audit report PDF](https://github.com/thirdweb-dev/contracts/blob/main/audit-reports/audit-12.pdf) |
 
 ---
@@ -70,14 +70,14 @@ The sections below document the full project history. If you only needed the cur
 - Ownership temporarily retained for LP setup, then permanently renounced
 - No presale, no ICO, no private sale, no team allocation of any kind
 
-### Liquidity Pool — June 29, 2025
+### Liquidity Pool: 30 June 2025
 
 - 300,000,000 ZARO + 6 ETH deployed to Uniswap V2 at launch
 - Initial price: 0.00000002 ETH per ZARO
-- LP tokens locked for 255 years via UNCX on the same day
+- LP tokens locked at UNCX until 30 June 2281
 - [Lock TX on Etherscan](https://etherscan.io/tx/0xbb17a0d05a167047fb478c9769badaed00fa40e964a54d2917181420d26f4581)
 
-### Ownership Renounced — June 29, 2025
+### Ownership Renounced: 30 June 2025
 
 Contract ownership permanently renounced immediately after LP setup. Owner is now the zero address. No further changes can be made by any party.
 
@@ -96,7 +96,7 @@ ZARO expanded to BNB Smart Chain (November 2, 2025) and Solana (November 9, 2025
 
 ### Post-Launch Market Activity — December 2025 and February 2026
 
-A portion of the non-locked supply changed hands through open-market activity. The company subsequently reacquired the equivalent supply through direct on-chain purchases from the Uniswap pool and direct settlements with original buyers at their original acquisition prices, funded entirely from personal capital. Total supply remained 1,000,000,000 throughout — no tokens were created or destroyed.
+A portion of the non-locked supply changed hands through open-market activity. The founder subsequently reacquired the equivalent supply from the Uniswap pool with his own money, and made a one-time personal offer on X, later closed, to buy ZARO from people who wanted to sell at the price they had paid. Total supply remained 1,000,000,000 throughout. No tokens were created or destroyed.
 
 Full record: https://www.zarocoin.xyz/verify
 

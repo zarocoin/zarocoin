@@ -33,7 +33,7 @@ The launch was structured to leave no administrative control over the token in t
 - No presale, no ICO, no private sale
 - No team allocation, no advisor allocation, no VC round
 - 0% transfer tax on every chain
-- Initial liquidity (300M ZARO + 6 ETH) seeded by the company and locked at UNCX for 255 years
+- Initial liquidity (300M ZARO + 6 ETH) seeded by the company and locked at UNCX until 30 June 2281
 - Contract ownership renounced to the zero address (post-launch transaction)
 - The founder acquired 195M ZARO from the company treasury at the public launch price via an on-chain OTC transaction — same price as anyone else paid on the open market
 
@@ -43,7 +43,7 @@ The launch was structured to leave no administrative control over the token in t
 
 | Chain | Role | Bridge | LP status |
 |---|---|---|---|
-| Ethereum | Origin | — | Locked 255 years via UNCX |
+| Ethereum | Origin | n/a | Locked at UNCX until 30 June 2281 |
 | Base | OP Stack L2 | OP Stack Standard Bridge | LP burned to `0x…dEaD` (permanent) |
 | BNB Chain | Wormhole wrapped | Wormhole Token Bridge | PancakeSwap V2 pool |
 | Solana | Wormhole wrapped | Wormhole Token Bridge | Meteora DLMM positions, locked |
@@ -58,7 +58,7 @@ Per-chain security profiles: [/docs/security](../security)
 
 **ZaroVerse Ltd.** — British Virgin Islands company (BVI No. 2183451), incorporated August 1, 2025. Operates from the UAE.
 
-**Founder & CEO:** Shihab Khalil. 25+ years in technology innovation. MBA, New York Institute of Technology. LLM in International Law and Global Leadership, Aristotle University. Also Founder & CEO of [ZagTrader](https://zagtrader.com) (founded 2009), an institutional fintech platform serving 100+ institutions across 25+ regulated markets. ZagTrader and ZaroVerse Ltd are operationally and legally separate.
+**Founder & CEO:** Shihab Khalil. 30 years in technology innovation. MBA, New York Institute of Technology. LLM in International Law and Global Leadership, Aristotle University. Also Founder & CEO of [ZagTrader](https://zagtrader.com) (founded 2009), an institutional fintech platform serving 100+ institutions across 25+ regulated markets. ZagTrader and ZaroVerse Ltd are operationally and legally separate.
 
 Full founder bio: [zarocoin.xyz/founder](https://www.zarocoin.xyz/founder).
 
@@ -70,7 +70,7 @@ ZARO has no allocations. No team, no VC, no presale, no vesting, no insider dist
 
 Every ZARO that exists is in one of two categories:
 
-1. **Permanently locked liquidity (300,000,000 ZARO + 6 ETH)** — seeded into Uniswap V2 at launch and locked at UNCX for 255 years. Cross-chain DEX pools on Base (LP burned), BNB Chain, and Solana (Meteora positions locked) hold a portion of bridged supply with the same permanence model per chain.
+1. **Locked liquidity (300,000,000 ZARO + 6 ETH)**: seeded into Uniswap V2 at launch and locked at UNCX until 30 June 2281. Cross-chain DEX pools on Base (LP burned), BNB Chain, and Solana (Meteora positions locked) hold a portion of bridged supply.
 
 2. **Acquired through market-price transactions (~700,000,000 ZARO)** — distributed across many wallets including the company and the founder. Every wallet in this category holds supply that was paid for at the same per-token price publicly available on the Uniswap pool.
 
@@ -84,7 +84,7 @@ Live circulating-supply data: [CoinGecko](https://www.coingecko.com/en/coins/zar
 
 ## 7. December 2025 Incident
 
-In December 2025, the founder's wallet and a portion of the company treasury were compromised through malware (detail at https://www.zarocoin.xyz/verify). The renounced contract, the 255-year LP lock, and the bridge backing were not affected: the structural defenses were not the breach point. A third-party forensic investigation was conducted by [Collisionless Global Technology Services Inc.](https://www.collisionless.io) and is published in full. The founder used his own money to reacquire ZARO from the Uniswap pool and to settle directly with original buyers over December 2025 to February 2026. The stolen supply was reacquired.
+In December 2025, the founder's wallet and a portion of the company treasury were compromised through malware (detail at https://www.zarocoin.xyz/verify). The renounced contract, the LP lock at UNCX, and the bridge backing were not affected: the structural defenses were not the breach point. A third-party forensic investigation was conducted by [Collisionless Global Technology Services Inc.](https://www.collisionless.io) and is published in full. The founder used his own money to reacquire ZARO from the Uniswap pool over December 2025 to February 2026, and made a one-time personal offer on X, later closed, to buy ZARO from people who wanted to sell at the price they had paid. The stolen supply was reacquired.
 
 The renounced contract did not allow a single new token to be minted during or after the incident.
 

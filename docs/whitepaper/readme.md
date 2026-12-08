@@ -37,14 +37,14 @@ The CMY (White) Paper replaces all earlier ZARO documentation. It is the canonic
 | **Standard** | ERC-20 (Ethereum canonical) |
 | **Total Supply** | 1,000,000,000 ZARO (fixed — no mint, ever) |
 | **Allocations** | None. No team, no VC, no presale, no vesting |
-| **Locked LP** | 300,000,000 ZARO (Uniswap V2, 255 years via UNCX) |
+| **Locked LP** | 300,000,000 ZARO (Ethereum Uniswap V2, locked at UNCX until 30 June 2281) |
 | **Live circulating data** | See [CoinGecko](https://www.coingecko.com/en/coins/zaro-coin) · [CoinMarketCap](https://coinmarketcap.com/currencies/zaro-coin/) |
 | **Contract (ETH)** | [`0xc311FD6DA9686507F33991543d8158EF5FaDd5E7`](https://etherscan.io/token/0xc311FD6DA9686507F33991543d8158EF5FaDd5E7) |
 | **Contract (BSC)** | [`0xa9D72F6C1490647DF20E8Fad3C136cA6AC42c2fc`](https://bscscan.com/token/0xa9D72F6C1490647DF20E8Fad3C136cA6AC42c2fc) |
 | **Contract (Solana)** | [`AbzXS6NfGvCtg5B1rqZ1JSfoDHkwTAeEYJkWkHhCe38W`](https://solscan.io/token/AbzXS6NfGvCtg5B1rqZ1JSfoDHkwTAeEYJkWkHhCe38W) |
 | **Contract (Base)** | [`0x1d4CeA73e212829d06B9a774d2e06be9DEe5AAB0`](https://basescan.org/token/0x1d4CeA73e212829d06B9a774d2e06be9DEe5AAB0) |
 | **Ownership** | Fully renounced — owner = zero address |
-| **LP Status** | Locked 255 years via UNCX (ETH) · Burned on Base · Locked on Solana (Meteora) |
+| **LP Status** | Locked at UNCX until 30 June 2281 (ETH) · Burned on Base · Locked on Solana (Meteora) |
 | **Bridge** | Wormhole (BSC, Solana, Base) |
 | **Launch Type** | 100% fair launch — no presale, no ICO, no team allocation, no VC |
 | **Launch Date** | June 29, 2025 |
@@ -91,7 +91,7 @@ The owner is the zero address. No admin keys. No mint function. No pause. No bla
 
 ### Liquidity Permanently Secured
 
-- ETH LP locked 255 years via UNCX — [Lock TX](https://etherscan.io/tx/0xbb17a0d05a167047fb478c9769badaed00fa40e964a54d2917181420d26f4581)
+- ETH LP locked at UNCX until 30 June 2281: [Lock TX](https://etherscan.io/tx/0xbb17a0d05a167047fb478c9769badaed00fa40e964a54d2917181420d26f4581)
 - Base LP burned to 0xdead permanently
 - Solana LP permanently locked via Meteora
 - Cannot be rug-pulled by anyone
@@ -102,7 +102,7 @@ There are no allocations. No team allocation, no advisor allocation, no VC, no p
 
 Every ZARO that exists is in one of two categories:
 
-1. **Permanently locked liquidity (300,000,000 ZARO + 6 ETH)** — seeded into the Uniswap V2 ZARO/WETH pool at launch on June 29, 2025, and locked at UNCX for 255 years. Cannot be withdrawn by anyone, including the founder. [Lock transaction](https://etherscan.io/tx/0xbb17a0d05a167047fb478c9769badaed00fa40e964a54d2917181420d26f4581).
+1. **Locked liquidity (300,000,000 ZARO + 6 ETH)**: seeded into the Uniswap V2 ZARO/WETH pool on 30 June 2025 and locked at UNCX until 30 June 2281. [Lock transaction](https://etherscan.io/tx/0xbb17a0d05a167047fb478c9769badaed00fa40e964a54d2917181420d26f4581).
 
 2. **Acquired through market-price transactions (700,000,000 ZARO)** — held across many wallets. Every wallet in this category holds supply that was paid for at the same per-token price publicly available on the Uniswap pool.
 
@@ -112,12 +112,12 @@ Every ZARO that exists is in one of two categories:
 
 In July 2025 the founder purchased 195,000,000 ZARO from the company treasury via an on-chain OTC transaction at the same per-token price as the public Uniswap pool — 3.9 ETH paid directly to the treasury wallet in exchange. Both legs of the transaction are independently verifiable on Etherscan.
 
-In December 2025, a malware attack drained the founder's wallet and a portion of the company treasury. The contract is renounced: no replacement tokens could be minted. Total supply remained at 1,000,000,000 throughout. The founder used his own money to reacquire ZARO from the Uniswap pool and to settle directly with original buyers over December 2025 to February 2026, via two parallel paths:
+In December 2025, a malware attack drained the founder's wallet and a portion of the company treasury. The contract is renounced: no replacement tokens could be minted. Total supply remained at 1,000,000,000 throughout. The founder used his own money to reacquire ZARO over December 2025 to February 2026, via two parallel paths:
 
-- **Path 1, Direct settlements:** original buyers were offered settlement at their original USD purchase price.
-- **Path 2, Open-market purchases:** on-chain purchases through the public Uniswap pool, at prevailing market prices, on the same access any other buyer had.
+- **Path 1, One-time personal offer:** the founder posted on X that anyone who had bought ZARO and wanted to sell at the price they had paid could sell it to him, with a deadline to respond. He later took the post down, and that closed the offer.
+- **Path 2, Open-market purchases:** on-chain purchases through the public Uniswap pool, on the same access any other buyer had.
 
-The supply that was stolen was reacquired. The founder's original 195M position, already paid for once at launch, was paid for again during the response. Some tokens were paid for twice (original purchase + settlement). The result is that **outside the 300M LP that has been mathematically untouchable since launch, every ZARO currently held by the company or the founder was paid for through capital deployed at market or original-buyer prices**.
+The supply that was stolen was reacquired. The founder's original 195M position, already paid for once at launch, was paid for again during the response. Some tokens were paid for twice. The result is that **outside the 300M LP that has been mathematically untouchable since launch, every ZARO currently held by the company or the founder was paid for through capital deployed at market or original-buyer prices**.
 
 Full record: https://www.zarocoin.xyz/verify
 

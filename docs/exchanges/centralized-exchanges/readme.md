@@ -31,7 +31,7 @@ For exchange due diligence and listing inquiries:
 | **Standard** | ERC-20 (Ethereum canonical) |
 | **Total Supply** | 1,000,000,000 ZARO (fixed — immutable) |
 | **Allocations** | None. No team, no VC, no presale, no vesting |
-| **Locked LP (ETH)** | 300,000,000 ZARO (Uniswap V2, 255 years via UNCX) |
+| **Locked LP (ETH)** | 300,000,000 ZARO (Uniswap V2, locked at UNCX until 30 June 2281) |
 | **Live Circulating** | See [CoinGecko](https://www.coingecko.com/en/coins/zaro-coin) / [CoinMarketCap](https://coinmarketcap.com/currencies/zaro-coin/) |
 | **Supply note** | Non-locked supply has been paid for at market price. No pending unlock, no vesting cliff. See https://www.zarocoin.xyz/verify. |
 | **Contract (ETH)** | `0xc311FD6DA9686507F33991543d8158EF5FaDd5E7` |

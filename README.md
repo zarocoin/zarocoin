@@ -24,7 +24,7 @@ This repository is the canonical source of truth for the ZARO token. All contrac
 - ✅ No presale
 - ✅ No team or advisor allocation
 - ✅ No VC allocation
-- ✅ Initial liquidity provided and locked for 255 years at UNCX (Ethereum)
+- ✅ Initial Ethereum Uniswap V2 liquidity locked at UNCX until 30 June 2281
 - ✅ Ownership of the token contract renounced
 - ✅ Based on Thirdweb's audited `TokenERC20` implementation (OpenZeppelin-based)
 
@@ -190,7 +190,7 @@ Before opening a PR:
 
 **CMY (White) Paper:** Token mechanics, tokenomics, Howey analysis, IP foundation, and the ZaroVerse universe. [→ View CMY (White) Paper](./docs/whitepaper/)
 
-**Structural facts:** Contract fully renounced — owner is the zero address. Ethereum LP locked 255 years via UNCX; old Base Aerodrome LP burned to 0x000…dEaD; active Base pool is Uniswap v3 ZARO/USDC (LP lock pending via UNCX); Solana LP locked with no expiry (Meteora). No controlling entity. No mint function accessible to any human key.
+**Structural facts:** Contract fully renounced, owner is the zero address. Ethereum Uniswap V2 liquidity locked at UNCX until 30 June 2281; old Base Aerodrome LP burned to 0x000…dEaD; active Base pool is Uniswap v3 ZARO/USDC (LP lock pending via UNCX); Solana LP locked with no expiry (Meteora). No controlling entity. No mint function accessible to any human key.
 
 ---
 
