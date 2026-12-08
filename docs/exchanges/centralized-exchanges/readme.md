@@ -11,11 +11,12 @@ ZARO is live and trading today across four decentralized exchanges on four chain
 | DEX | Chain | Pool |
 |---|---|---|
 | Uniswap V2 | Ethereum | [DexScreener](https://dexscreener.com/ethereum/0x53085839a2ee860e58108665825fc7ef5e061213) · [Trade](https://app.uniswap.org/swap?outputCurrency=0xc311FD6DA9686507F33991543d8158EF5FaDd5E7&chain=mainnet) |
+| Uniswap v3 (ZARO/USDC 0.01%) | Base | [DexScreener](https://dexscreener.com/base/0x768eafe02ae5845aef95546f3e086132dda254cf) · Primary low-cost trading rail |
 | PancakeSwap | BNB Chain | [DexScreener](https://dexscreener.com/bsc/0x0284deba18b1b4ea4e31af5a0a808b8b0cc4d056) |
 | Meteora DLMM | Solana | [DexScreener](https://dexscreener.com/solana/3voEHD9BvxKSPVFhhTGweuuexcLEqf1PKd1i2h2CS9JT) |
-| Aerodrome | Base | [DexScreener](https://dexscreener.com/base/0x55f0a6b67cae42f6a38f754ae7d814bcece1a80a) |
+| Aerodrome (fallback) | Base | [DexScreener](https://dexscreener.com/base/0x55f0a6b67cae42f6a38f754ae7d814bcece1a80a) |
 
-Liquidity on Ethereum is permanently locked (255 years via UNCX). Base LP is permanently burned. Solana LP is permanently locked via Meteora.
+Liquidity on Ethereum is permanently locked (255 years via UNCX). The Base Aerodrome fallback LP is burned; the active Uniswap v3 pool is not locked yet. Solana LP is permanently locked via Meteora.
 
 ---
 
@@ -32,7 +33,7 @@ For exchange due diligence and listing inquiries:
 | **Allocations** | None. No team, no VC, no presale, no vesting |
 | **Locked LP (ETH)** | 300,000,000 ZARO (Uniswap V2, 255 years via UNCX) |
 | **Live Circulating** | See [CoinGecko](https://www.coingecko.com/en/coins/zaro-coin) / [CoinMarketCap](https://coinmarketcap.com/currencies/zaro-coin/) |
-| **Supply note** | Non-locked supply has been paid for at market price — including post-Dec 2025 buyback. No pending unlock, no vesting cliff. See [zarocoin.xyz/buyback](https://www.zarocoin.xyz/buyback). |
+| **Supply note** | Non-locked supply has been paid for at market price. The founder used his own money to reacquire ZARO from the Uniswap pool and to settle directly with original buyers after Dec 2025. No pending unlock, no vesting cliff. See https://www.zarocoin.xyz/verify. |
 | **Contract (ETH)** | `0xc311FD6DA9686507F33991543d8158EF5FaDd5E7` |
 | **Contract (BSC)** | `0xa9D72F6C1490647DF20E8Fad3C136cA6AC42c2fc` |
 | **Contract (Solana)** | `AbzXS6NfGvCtg5B1rqZ1JSfoDHkwTAeEYJkWkHhCe38W` |

@@ -98,7 +98,7 @@ ZARO expanded to BNB Smart Chain (November 2, 2025) and Solana (November 9, 2025
 
 A portion of the non-locked supply changed hands through open-market activity. The company subsequently reacquired the equivalent supply through direct on-chain purchases from the Uniswap pool and direct settlements with original buyers at their original acquisition prices, funded entirely from personal capital. Total supply remained 1,000,000,000 throughout — no tokens were created or destroyed.
 
-Full record: [zarocoin.xyz/buyback](https://www.zarocoin.xyz/buyback) · [zarocoin.xyz/history](https://www.zarocoin.xyz/history)
+Full record: https://www.zarocoin.xyz/verify
 
 ### Base Expansion — May 2026
 
