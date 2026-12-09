@@ -59,7 +59,7 @@ Per-chain security profiles: [/docs/security](../security)
 
 **ZaroVerse Ltd.** — British Virgin Islands company (BVI No. 2183451), incorporated August 1, 2025. Operates from the UAE.
 
-**Founder & CEO:** Shihab Khalil. 30 years in technology innovation. MBA, New York Institute of Technology. LLM in International Law and Global Leadership, Aristotle University. Also Founder & CEO of [ZagTrader](https://zagtrader.com) (founded 2009), an institutional fintech platform serving 100+ institutions across 25+ regulated markets. ZagTrader and ZaroVerse Ltd are operationally and legally separate.
+**Founder & CEO:** Shihab Khalil, founder of ZARO Coin and ZaroVerse. 30 years in technology. MBA, New York Institute of Technology. LLM in International Law and Global Leadership, Aristotle University.
 
 Full founder bio: [zarocoin.xyz/founder](https://www.zarocoin.xyz/founder).
 
