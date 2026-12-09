@@ -46,7 +46,7 @@ On December 11, he hacked in with a Trojan horse, got access to my PC, reached m
 
 ## What Changed
 
-Before December 11, ZaroVerse existed in broad strokes. I had a universe, a cosmic saga, a CMYK power system, a yellow protagonist, characters that would eventually populate a saga and its mythology. But it was high-level. Outlines, sketches, intentions. I'd been running it as a side creative project on top of an established career, monitoring the build from a distance, letting the heart of it move at its own pace while the operational discipline of my other work stayed in its own lane.
+Before December 11, ZaroVerse existed in broad strokes. I had a universe, a cosmic saga, a CMYK power system, a yellow protagonist, characters that would eventually populate its mythology. But it was high-level. Outlines, sketches, intentions. I'd been running it as a side creative project on top of an established career, monitoring the build from a distance, letting the heart of it move at its own pace while the operational discipline of my other work stayed in its own lane.
 
 The night of December 11 changed that.
 
