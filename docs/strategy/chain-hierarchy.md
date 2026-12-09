@@ -72,7 +72,7 @@ Both chains are maintained for continuity. Existing liquidity is kept alive. Nei
 | Mint | `AbzXS6NfGvCtg5B1rqZ1JSfoDHkwTAeEYJkWkHhCe38W` |
 | Bridge | Wormhole Token Bridge (Program-Derived Address mint authority) |
 | DEX | Raydium |
-| LP | Locked (Meteora DLMM, no expiry) |
+| LP | Permanently locked, no expiry (Meteora DAMM v2) |
 | Explorer | https://solscan.io/token/AbzXS6NfGvCtg5B1rqZ1JSfoDHkwTAeEYJkWkHhCe38W |
 
 **Note:** Mint authority is a Wormhole PDA (`BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7`) — a program-derived address with no private key.

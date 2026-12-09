@@ -47,7 +47,7 @@ The launch was structured to leave no administrative control over the token in t
 | Ethereum | Origin | n/a | Locked at UNCX until 30 June 2281 |
 | Base | OP Stack L2 | OP Stack Standard Bridge | LP burned to `0x…dEaD` (permanent) |
 | BNB Chain | Wormhole wrapped | Wormhole Token Bridge | PancakeSwap V2 pool |
-| Solana | Wormhole wrapped | Wormhole Token Bridge | Meteora DLMM positions, locked |
+| Solana | Wormhole wrapped | Wormhole Token Bridge | Meteora DAMM v2, permanently locked |
 
 The Ethereum cap (1,000,000,000) is enforced at the origin layer. No bridge can create new supply.
 
@@ -71,7 +71,7 @@ ZARO has no allocations. No team, no VC, no vesting, no insider distribution. No
 
 Every ZARO that exists is in one of two categories:
 
-1. **Locked liquidity (300,000,000 ZARO + 6 ETH)**: seeded into Uniswap V2 at launch and locked at UNCX until 30 June 2281. Cross-chain DEX pools on Base (LP burned), BNB Chain, and Solana (Meteora positions locked) hold a portion of bridged supply.
+1. **Locked liquidity (300,000,000 ZARO + 6 ETH)**: seeded into Uniswap V2 at launch and locked at UNCX until 30 June 2281. Cross-chain DEX pools on Base (LP burned), BNB Chain, and Solana (Meteora DAMM v2, locked forever with no key) hold a portion of bridged supply.
 
 2. **Acquired through market-price transactions (~700,000,000 ZARO)** — distributed across many wallets including the company and the founder. Every wallet in this category holds supply that was paid for at the same per-token price publicly available on the Uniswap pool.
 

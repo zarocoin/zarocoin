@@ -10,7 +10,7 @@ Current state is at the top. The full chronological record is below.
 |---|---|
 | Total supply | 1,000,000,000 ZARO — fixed, no mint function |
 | Allocations | None. No team tokens, no VC round, no vesting schedule. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price |
-| Locked LP | 300,000,000 ZARO in Uniswap V2 ETH (UNCX, locked until 30 June 2281). Base Aerodrome ZARO/WETH LP burned to `0x000…dEaD` (permanent). Solana LP locked with no expiry (Meteora). |
+| Locked LP | 300,000,000 ZARO in Uniswap V2 ETH (UNCX, locked until 30 June 2281). Base Aerodrome ZARO/WETH LP burned to `0x000…dEaD` (permanent). Solana LP permanently locked, no expiry (Meteora DAMM v2). |
 | Active Base LP | ZARO/USDC 0.01% Uniswap v3 pool on Base (primary trading rail). Aerodrome ZARO/WETH pool active as fallback. |
 | Non-locked supply | ~700,000,000 ZARO — every token acquired through market-price transactions |
 | Pending unlock / vesting cliff | None |
