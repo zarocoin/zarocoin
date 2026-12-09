@@ -75,7 +75,7 @@ The CMY (White) Paper is organized in 9 parts:
 
 ZARO is a **fixed-supply ERC-20 collectible** — the canonical on-chain artifact of the ZaroVerse fictional universe. The Giving Tree in the ZaroVerse narrative produces exactly 1 billion fruits — no more, ever. The token's fixed supply is a direct expression of the lore itself.
 
-ZARO is not a meme coin. It is not a DeFi protocol. It is not a governance token.
+ZARO is not a meme coin. It is not a DeFi protocol. It is not a governance token. It is not a security.
 
 ### ZaroVerse & ZARO — Two Distinct Layers
 
@@ -133,7 +133,7 @@ Note: third-party trackers may flag large holding addresses as "non-circulating"
 
 ### Classification
 
-ZARO is a fixed-supply cultural collectible referencing the ZaroVerse universe. It is not offered for sale by the company. The CMY (White) Paper contains analysis of ZARO's structure in Part V. Post-renouncement, no controlling entity exists whose work determines the token's value.
+ZARO is not a security. ZARO is a fixed-supply cultural collectible referencing the ZaroVerse universe. It is not offered for sale by the company. The CMY (White) Paper contains analysis of ZARO's structure in Part V. Post-renouncement, no controlling entity exists whose work determines the token's value.
 
 ### Jurisdiction
 
