@@ -36,7 +36,7 @@ The CMY (White) Paper replaces all earlier ZARO documentation. It is the canonic
 | **Symbol** | ZARO |
 | **Standard** | ERC-20 (Ethereum canonical) |
 | **Total Supply** | 1,000,000,000 ZARO (fixed — no mint, ever) |
-| **Allocations** | None. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price |
+| **Allocations** | None. No team, no VC, no vesting. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price |
 | **Locked LP** | 300,000,000 ZARO (Ethereum Uniswap V2, locked at UNCX until 30 June 2281) |
 | **Live circulating data** | See [CoinGecko](https://www.coingecko.com/en/coins/zaro-coin) · [CoinMarketCap](https://coinmarketcap.com/currencies/zaro-coin/) |
 | **Contract (ETH)** | [`0xc311FD6DA9686507F33991543d8158EF5FaDd5E7`](https://etherscan.io/token/0xc311FD6DA9686507F33991543d8158EF5FaDd5E7) |
@@ -46,7 +46,7 @@ The CMY (White) Paper replaces all earlier ZARO documentation. It is the canonic
 | **Ownership** | Fully renounced — owner = zero address |
 | **LP Status** | Locked at UNCX until 30 June 2281 (ETH) · Burned on Base · Locked on Solana (Meteora) |
 | **Bridge** | Wormhole (BSC, Solana, Base) |
-| **Launch Type** | Fair launch: no presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price |
+| **Launch Type** | Fair launch: no team allocation, no VC. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price |
 | **Launch Date** | June 29, 2025 |
 
 ---
