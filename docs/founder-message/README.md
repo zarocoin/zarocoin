@@ -8,4 +8,4 @@ Primary-source record of public messages from the founder of ZaroVerse Ltd, Shih
 
 This is the only founder message retained in the canonical repository. Earlier messages from 2025 (early launch and post-launch positioning posts) were retired in May 2026 — they reflected an earlier promotional voice that no longer matches the project's current sober posture.
 
-Founder Message #3 mirrors Section 8 of [zarocoin.xyz/history](https://www.zarocoin.xyz/history#founder-voice), where it is published with editorial framing for the chronological record. This repository holds the canonical text.
+Founder Message #3 is published on the coin site at https://www.zarocoin.xyz/verify/the-decision. This repository holds the canonical text.

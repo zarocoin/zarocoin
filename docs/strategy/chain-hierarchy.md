@@ -16,7 +16,7 @@ This document defines the official chain hierarchy for the ZARO multi-chain depl
 | Contract | `0xc311FD6DA9686507F33991543d8158EF5FaDd5E7` |
 | Standard | ERC-20 (Thirdweb minimal proxy, OpenZeppelin-based, audited) |
 | Supply enforcement | All 1,000,000,000 ZARO originate here. The hard cap is enforced at this layer and is immutable. |
-| LP | 300,000,000 ZARO + 6 ETH in Uniswap V2, locked 255 years via UNCX — no unlock possible |
+| LP | 300,000,000 ZARO + 6 ETH in Uniswap V2, locked at UNCX until 30 June 2281 |
 | Explorer | https://etherscan.io/token/0xc311FD6DA9686507F33991543d8158EF5FaDd5E7 |
 | DEX | https://app.uniswap.org/swap?outputCurrency=0xc311FD6DA9686507F33991543d8158EF5FaDd5E7&chain=mainnet |
 

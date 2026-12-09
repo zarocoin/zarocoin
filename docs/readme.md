@@ -8,7 +8,7 @@ Official documentation for ZARO — the on-chain artifact of the ZaroVerse ficti
 
 | Folder | Contents |
 |---|---|
-| [`whitepaper/`](./whitepaper/) | CMY (White) Paper — the canonical project document |
+| [`whitepaper/`](./whitepaper/) | The Yellow Prime Paper — the canonical project document |
 | [`transparency/`](./transparency/) | Full on-chain launch history, LP locks, wallet records |
 | [`security/`](./security/) | Per-chain security profiles, audit references, Blockaid and GoPlus results |
 | [`legal/`](./legal/) | Certificate of incorporation and legal documentation |
@@ -20,6 +20,6 @@ Official documentation for ZARO — the on-chain artifact of the ZaroVerse ficti
 
 ---
 
-ZARO is a community-driven on-chain collectible on Ethereum, owned by no one, operated through a renounced contract with permanently locked liquidity. It is the canonical digital artifact of the ZaroVerse fictional universe, not a security, not a meme coin, not a utility token.
+ZARO is a community-driven on-chain collectible on Ethereum, owned by no one, operated through a renounced contract. Ethereum Uniswap V2 liquidity is locked at UNCX until 30 June 2281. It is the canonical digital artifact of the ZaroVerse fictional universe, not a security, not a meme coin, not a utility token.
 
 See: [https://www.zarocoin.xyz](https://www.zarocoin.xyz)

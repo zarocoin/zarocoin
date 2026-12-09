@@ -60,7 +60,7 @@ No owner exists. No wallet has any privileged role. No balance-altering function
 | Item | Detail |
 |---|---|
 | Total supply | 1,000,000,000 ZARO (fixed, immutable) |
-| Uniswap V2 LP | 300M ZARO + 6 ETH — locked 255 years via UNCX |
+| Uniswap V2 LP | 300M ZARO + 6 ETH, locked at UNCX until 30 June 2281 |
 | Lock TX | [`0xbb17a0d0...`](https://etherscan.io/tx/0xbb17a0d05a167047fb478c9769badaed00fa40e964a54d2917181420d26f4581) |
 | Bridge escrow (BSC + SOL) | ~11M ZARO locked in Wormhole custody |
 | Bridge escrow (Base) | 10M ZARO locked in L1StandardBridge |
