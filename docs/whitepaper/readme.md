@@ -61,7 +61,7 @@ The CMY (White) Paper is organized in 9 parts:
 | II | Early Explorer | Who finds it first — the garage phase |
 | III | The Universe | ZaroVerse, lore, IP, the Giving Tree |
 | IV | Tokenomics | Supply, distribution, all LP locks |
-| V | Legal Classification | Howey Test analysis — why ZARO is not a security |
+| V | Legal Classification | Analysis of ZARO's structure and characteristics |
 | VI | Security | Renounced contract, permanent LP locks, audit |
 | VII | The Road Ahead | ZaroVerse ecosystem roadmap — books, games, merchandise, IP licensing |
 | VIII | Team | Founder, company, ZaroVerse Ltd. |
@@ -75,7 +75,7 @@ The CMY (White) Paper is organized in 9 parts:
 
 ZARO is a **fixed-supply ERC-20 collectible** — the canonical on-chain artifact of the ZaroVerse fictional universe. The Giving Tree in the ZaroVerse narrative produces exactly 1 billion fruits — no more, ever. The token's fixed supply is a direct expression of the lore itself.
 
-ZARO is not a meme coin. It is not a DeFi protocol. It is not a governance token. It is not a security.
+ZARO is not a meme coin. It is not a DeFi protocol. It is not a governance token.
 
 ### ZaroVerse & ZARO — Two Distinct Layers
 
@@ -131,9 +131,9 @@ Circulating-supply tracking is best read from third-party platforms:
 
 Note: third-party trackers may flag large holding addresses as "non-circulating" by default. These addresses hold market-acquired supply, not free allocations. Project's view: every ZARO is either permanently locked in the public LP or has cleared a market mechanism. There is no pending unlock, no vesting cliff, no insider distribution waiting to enter the market.
 
-### Legal Classification
+### Classification
 
-Under BVI law: a cultural non-security collectible. The CMY (White) Paper contains a full four-prong Howey Test analysis in Part V. ZARO fails the "efforts of others" prong definitively: post-renouncement, no controlling entity exists whose work determines the token's value. This is the same structural position as Bitcoin.
+ZARO is a fixed-supply cultural collectible referencing the ZaroVerse universe. It is not offered for sale by the company. The CMY (White) Paper contains analysis of ZARO's structure in Part V. Post-renouncement, no controlling entity exists whose work determines the token's value.
 
 ### Jurisdiction
 
