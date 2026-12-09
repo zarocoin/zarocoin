@@ -48,7 +48,7 @@ For full transparency details, audits, and launch breakdown, see:
 - 🔍 **Transparency:**
   [`/docs/transparency`](./docs/transparency)
 
-- 📄 **CMY (White) Paper:**
+- 📄 **The Yellow Prime Paper:**
   [`/docs/whitepaper`](./docs/whitepaper)
 
 - 🛡 **Security & Contract Info:**
@@ -62,7 +62,7 @@ This repo serves as a **documentation hub** for exchanges, partners, and the com
 
 ### 2.1 Core ZARO Docs
 
-- 📄 **CMY (White) Paper:**
+- 📄 **The Yellow Prime Paper:**
   [`/docs/whitepaper`](./docs/whitepaper)
 
 - 🔍 **Transparency (Launch, Liquidity, Wallets):**
@@ -154,7 +154,7 @@ These are the **official, canonical external links** for ZARO Coin.
 - 🧾 **Transparency Report:**
   https://github.com/zarocoin/zarocoin/tree/main/docs/transparency
 
-- 📄 **CMY (White) Paper:**
+- 📄 **The Yellow Prime Paper:**
   https://github.com/zarocoin/zarocoin/tree/main/docs/whitepaper
 
 - 🔐 **Security Docs:**
@@ -183,7 +183,7 @@ Before opening a PR:
 
 **Copyright:** US Copyright registered for the ZARO character (visual + narrative) and the ZaroVerse story/lore (Book 1 — The Yellow Spark). [→ View Trademarks](./docs/trademarks/)
 
-**CMY (White) Paper:** Token mechanics, tokenomics, structural analysis, IP foundation, and the ZaroVerse universe. [→ View CMY (White) Paper](./docs/whitepaper/)
+**The Yellow Prime Paper:** Token mechanics, tokenomics, structural analysis, IP foundation, and the ZaroVerse universe. [→ View The Yellow Prime Paper](./docs/whitepaper/)
 
 **Structural facts:** Contract fully renounced, owner is the zero address. Ethereum Uniswap V2 liquidity locked at UNCX until 30 June 2281; old Base Aerodrome LP burned to 0x000…dEaD; active Base pool is Uniswap v3 ZARO/USDC (LP lock pending via UNCX); Solana LP locked with no expiry (Meteora). No controlling entity. No mint function accessible to any human key.
 

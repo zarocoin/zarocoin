@@ -43,7 +43,7 @@ For exchange due diligence and listing inquiries:
 | **Launch Date** | June 29, 2025 |
 | **Category** | Cultural collectible / IP-backed digital artifact |
 | **Website** | https://www.zarocoin.xyz |
-| **CMY (White) Paper** | https://github.com/zarocoin/zarocoin/blob/main/docs/whitepaper/whitepaper.pdf |
+| **The Yellow Prime Paper** | https://github.com/zarocoin/zarocoin/blob/main/docs/whitepaper/whitepaper.pdf |
 | **Security Docs** | https://github.com/zarocoin/zarocoin/tree/main/docs/security |
 | **CoinGecko** | https://www.coingecko.com/en/coins/zaro-coin |
 | **CoinMarketCap** | https://coinmarketcap.com/currencies/zaro-coin/ |

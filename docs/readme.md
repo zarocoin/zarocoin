@@ -8,7 +8,7 @@ Official documentation for ZARO — the on-chain artifact of the ZaroVerse ficti
 
 | Folder | Contents |
 |---|---|
-| [`whitepaper/`](./whitepaper/) | CMY (White) Paper — the canonical project document |
+| [`whitepaper/`](./whitepaper/) | The Yellow Prime Paper — the canonical project document |
 | [`transparency/`](./transparency/) | Full on-chain launch history, LP locks, wallet records |
 | [`security/`](./security/) | Per-chain security profiles, audit references, Blockaid and GoPlus results |
 | [`legal/`](./legal/) | Certificate of incorporation and legal documentation |

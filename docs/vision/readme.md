@@ -110,7 +110,7 @@ All structural facts above are independently verifiable on-chain.
 |---|---|
 | Transparency report | [/docs/transparency](../transparency) |
 | Security profiles (per chain) | [/docs/security](../security) |
-| CMY (White) Paper | [/docs/whitepaper](../whitepaper) |
+| The Yellow Prime Paper | [/docs/whitepaper](../whitepaper) |
 | Trademarks & USPTO filings | [/docs/trademarks](../trademarks) |
 | Founder messages | [/docs/founder-message](../founder-message) |
 | December 2025 incident record | [/docs/security/incidents/2025-12-11-malware-compromise](../security/incidents/2025-12-11-malware-compromise) |
