@@ -10,4 +10,4 @@ This folder contains official legal documents issued to or by **ZaroVerse Ltd. (
 
 ## Disclaimer
 
-These materials are provided for transparency and reference. They are not investment, financial, or legal advice. ZARO has no intrinsic value and is not offered for sale by the company.
+These materials are provided for transparency and reference. They are not investment, financial, or legal advice. ZARO has no intrinsic value. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price.

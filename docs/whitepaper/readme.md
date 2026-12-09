@@ -36,7 +36,7 @@ The CMY (White) Paper replaces all earlier ZARO documentation. It is the canonic
 | **Symbol** | ZARO |
 | **Standard** | ERC-20 (Ethereum canonical) |
 | **Total Supply** | 1,000,000,000 ZARO (fixed — no mint, ever) |
-| **Allocations** | None. No team, no VC, no presale, no vesting |
+| **Allocations** | None. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price |
 | **Locked LP** | 300,000,000 ZARO (Ethereum Uniswap V2, locked at UNCX until 30 June 2281) |
 | **Live circulating data** | See [CoinGecko](https://www.coingecko.com/en/coins/zaro-coin) · [CoinMarketCap](https://coinmarketcap.com/currencies/zaro-coin/) |
 | **Contract (ETH)** | [`0xc311FD6DA9686507F33991543d8158EF5FaDd5E7`](https://etherscan.io/token/0xc311FD6DA9686507F33991543d8158EF5FaDd5E7) |
@@ -46,7 +46,7 @@ The CMY (White) Paper replaces all earlier ZARO documentation. It is the canonic
 | **Ownership** | Fully renounced — owner = zero address |
 | **LP Status** | Locked at UNCX until 30 June 2281 (ETH) · Burned on Base · Locked on Solana (Meteora) |
 | **Bridge** | Wormhole (BSC, Solana, Base) |
-| **Launch Type** | 100% fair launch — no presale, no ICO, no team allocation, no VC |
+| **Launch Type** | Fair launch: no presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price |
 | **Launch Date** | June 29, 2025 |
 
 ---
@@ -98,7 +98,7 @@ The owner is the zero address. No admin keys. No mint function. No pause. No bla
 
 ### 100% Fair Launch — No Allocations Exist
 
-There are no allocations. No team allocation, no advisor allocation, no VC, no presale, no ICO, no private sale, no vesting, no insider distribution. None has ever existed.
+There are no allocations. No team allocation, no advisor allocation, no VC, no vesting, no insider distribution. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price.
 
 Every ZARO that exists is in one of two categories:
 
@@ -133,7 +133,7 @@ Note: third-party trackers may flag large holding addresses as "non-circulating"
 
 ### Classification
 
-ZARO is not a security. ZARO is a fixed-supply cultural collectible referencing the ZaroVerse universe. It is not offered for sale by the company. The CMY (White) Paper contains analysis of ZARO's structure in Part V. Post-renouncement, no controlling entity exists whose work determines the token's value.
+ZARO is not a security. ZARO is a fixed-supply cultural collectible referencing the ZaroVerse universe. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price. The CMY (White) Paper contains analysis of ZARO's structure in Part V. Post-renouncement, no controlling entity exists whose work determines the token's value.
 
 ### Jurisdiction
 

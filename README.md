@@ -21,7 +21,7 @@ This repository is the canonical source of truth for the ZARO token. All contrac
 - ✅ Deployed on **Ethereum (ERC-20)** — canonical origin, reference market
 - ✅ Bridged to **Base** via OP Stack Standard Bridge — **primary low-cost trading rail** (Uniswap v3 ZARO/USDC 0.01%)
 - ✅ Bridged to **BNB Chain** and **Solana** via Wormhole — maintained for existing holders
-- ✅ No presale
+- ✅ No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price
 - ✅ No team or advisor allocation
 - ✅ No VC allocation
 - ✅ Initial Ethereum Uniswap V2 liquidity locked at UNCX until 30 June 2281

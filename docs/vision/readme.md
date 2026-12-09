@@ -21,7 +21,8 @@ ZARO is the on-chain artifact of the **ZaroVerse** fictional universe — a tran
 - Not a utility token
 - Not a governance token
 - Not a security
-- Not sold by the company, trading occurs only via third-party decentralized exchanges
+- No presale, no ICO, no public sale
+- The only sale was a one-time OTC purchase by the founder at the launch pool price; trading occurs only via third-party decentralized exchanges
 - Has no intrinsic value; the company makes no financial claims about it
 
 ---
@@ -30,7 +31,7 @@ ZARO is the on-chain artifact of the **ZaroVerse** fictional universe — a tran
 
 The launch was structured to leave no administrative control over the token in the company's hands:
 
-- No presale, no ICO, no private sale
+- No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price
 - No team allocation, no advisor allocation, no VC round
 - 0% transfer tax on every chain
 - Initial liquidity (300M ZARO + 6 ETH) seeded by the company and locked at UNCX until 30 June 2281
@@ -66,7 +67,7 @@ Full founder bio: [zarocoin.xyz/founder](https://www.zarocoin.xyz/founder).
 
 ## 6. Supply and Liquidity
 
-ZARO has no allocations. No team, no VC, no presale, no vesting, no insider distribution. None has ever existed.
+ZARO has no allocations. No team, no VC, no vesting, no insider distribution. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price.
 
 Every ZARO that exists is in one of two categories:
 
