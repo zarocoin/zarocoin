@@ -83,15 +83,7 @@ Live circulating-supply data: [CoinGecko](https://www.coingecko.com/en/coins/zar
 
 ---
 
-## 7. December 2025 Incident
-
-In December 2025, the founder's wallet and a portion of the company treasury were compromised through malware (detail at https://www.zarocoin.xyz/verify). The renounced contract, the LP lock at UNCX, and the bridge backing were not affected: the structural defenses were not the breach point. A third-party forensic investigation was conducted by [Collisionless Global Technology Services Inc.](https://www.collisionless.io) and is published in full. The founder used his own money to reacquire ZARO from the Uniswap pool over December 2025 to February 2026, and made a one-time personal offer on X, later closed, to buy ZARO from people who wanted to sell at the price they had paid. The stolen supply was reacquired.
-
-The renounced contract did not allow a single new token to be minted during or after the incident.
-
----
-
-## 8. Holder Equality
+## 7. Holder Equality
 
 In the ZARO ecosystem:
 
@@ -104,7 +96,7 @@ All structural facts above are independently verifiable on-chain.
 
 ---
 
-## 9. Documentation
+## 8. Documentation
 
 | Document | Location |
 |---|---|
@@ -113,11 +105,10 @@ All structural facts above are independently verifiable on-chain.
 | The Yellow Prime Paper | [/docs/whitepaper](../whitepaper) |
 | Trademarks & USPTO filings | [/docs/trademarks](../trademarks) |
 | Founder messages | [/docs/founder-message](../founder-message) |
-| December 2025 incident record | [/docs/security/incidents/2025-12-11-malware-compromise](../security/incidents/2025-12-11-malware-compromise) |
 
 ---
 
-## 10. Technical Reference (Ethereum origin)
+## 9. Technical Reference (Ethereum origin)
 
 | Field | Value |
 |---|---|
