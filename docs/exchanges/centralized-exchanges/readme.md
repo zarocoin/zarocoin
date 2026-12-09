@@ -13,7 +13,7 @@ ZARO is live and trading today across four decentralized exchanges on four chain
 | Uniswap V2 | Ethereum | [DexScreener](https://dexscreener.com/ethereum/0x53085839a2ee860e58108665825fc7ef5e061213) · [Trade](https://app.uniswap.org/swap?outputCurrency=0xc311FD6DA9686507F33991543d8158EF5FaDd5E7&chain=mainnet) |
 | Uniswap v3 (ZARO/USDC 0.01%) | Base | [DexScreener](https://dexscreener.com/base/0x768eafe02ae5845aef95546f3e086132dda254cf) · Primary low-cost trading rail |
 | PancakeSwap | BNB Chain | [DexScreener](https://dexscreener.com/bsc/0x0284deba18b1b4ea4e31af5a0a808b8b0cc4d056) |
-| Meteora DLMM | Solana | [DexScreener](https://dexscreener.com/solana/3voEHD9BvxKSPVFhhTGweuuexcLEqf1PKd1i2h2CS9JT) |
+| Meteora DAMM v2 | Solana | [DexScreener](https://dexscreener.com/solana/3voEHD9BvxKSPVFhhTGweuuexcLEqf1PKd1i2h2CS9JT) |
 | Aerodrome (fallback) | Base | [DexScreener](https://dexscreener.com/base/0x55f0a6b67cae42f6a38f754ae7d814bcece1a80a) |
 
 Ethereum Uniswap V2 liquidity is locked at UNCX until 30 June 2281.

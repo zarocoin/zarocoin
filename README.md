@@ -185,7 +185,7 @@ Before opening a PR:
 
 **The Yellow Prime Paper:** Token mechanics, tokenomics, structural analysis, IP foundation, and the ZaroVerse universe. [→ View The Yellow Prime Paper](./docs/whitepaper/)
 
-**Structural facts:** Contract fully renounced, owner is the zero address. Ethereum Uniswap V2 liquidity locked at UNCX until 30 June 2281; old Base Aerodrome LP burned to 0x000…dEaD; active Base pool is Uniswap v3 ZARO/USDC (LP lock pending via UNCX); Solana LP locked with no expiry (Meteora). No controlling entity. No mint function accessible to any human key.
+**Structural facts:** Contract fully renounced, owner is the zero address. Ethereum Uniswap V2 liquidity locked at UNCX until 30 June 2281; old Base Aerodrome LP burned to 0x000…dEaD; active Base pool is Uniswap v3 ZARO/USDC (LP lock pending via UNCX); Solana LP permanently locked, no expiry (Meteora DAMM v2). No controlling entity. No mint function accessible to any human key.
 
 ---
 

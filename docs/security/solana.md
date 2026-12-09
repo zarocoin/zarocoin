@@ -56,10 +56,10 @@ In May 2026, a Wormhole re-attestation was performed to correct the on-chain met
 
 ## LP Lock Status
 
-- **Meteora DLMM Pool:** [`3voEHD9BvxKSPVFhhTGweuuexcLEqf1PKd1i2h2CS9JT`](https://dexscreener.com/solana/3voEHD9BvxKSPVFhhTGweuuexcLEqf1PKd1i2h2CS9JT)
-- **LP Status:** Both LP positions permanently locked on Meteora — no expiry, verifiable on-chain.
-- **Lock TX 1 (`LockPosition`):** [`4rpywoAMppE...`](https://solscan.io/tx/4rpywoAMppEi3TKoDBMGaoHFM68ZrCPeFaAqWS594jaBxxffTJ3xJomryxoAnTzZwQeUBqBG6eXxHx5o32iFg53g)
-- **Lock TX 2 (`PermanentLockPosition`):** [`VDPMnodXGFf...`](https://solscan.io/tx/VDPMnodXGFfk664mY9fBtqckQa2QaShca1C4gWMxW86KDC4cVGWRrRWMS1VmYiDF1S44q73yo8umpXjHHeejSj7)
+- **Meteora DAMM v2 Pool:** [`3voEHD9BvxKSPVFhhTGweuuexcLEqf1PKd1i2h2CS9JT`](https://dexscreener.com/solana/3voEHD9BvxKSPVFhhTGweuuexcLEqf1PKd1i2h2CS9JT)
+- **LP Position:** [`G2P8ihC542p6ynoWWmYKgWDzrdtziPkHoJXdQTfD36qq`](https://solscan.io/account/G2P8ihC542p6ynoWWmYKgWDzrdtziPkHoJXdQTfD36qq)
+- **Lock Status:** Locked forever with no key. No one, including the founder, can ever unlock or withdraw it.
+- **PermanentLockPosition TX:** [`VDPMnodXGFf...`](https://solscan.io/tx/VDPMnodXGFfk664mY9fBtqckQa2QaShca1C4gWMxW86KDC4cVGWRrRWMS1VmYiDF1S44q73yo8umpXjHHeejSj7)
 
 ---
 
@@ -82,7 +82,7 @@ In May 2026, a Wormhole re-attestation was performed to correct the on-chain met
 | Wormhole bridge (ETH) | https://etherscan.io/address/0x3ee18B2214AFF97000D974cf647E7C347E8fa585 |
 | Wormhole bridge PDA | https://solscan.io/account/BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7 |
 | Bridge TX (ETH→SOL) | https://wormholescan.io/#/tx/0xac3641564d6d619575c0332969d90225ffb64ae2807992f4e862cd2720a4dd1f?network=MAINNET |
-| Meteora DLMM pool | https://dexscreener.com/solana/3voEHD9BvxKSPVFhhTGweuuexcLEqf1PKd1i2h2CS9JT |
+| Meteora DAMM v2 pool | https://dexscreener.com/solana/3voEHD9BvxKSPVFhhTGweuuexcLEqf1PKd1i2h2CS9JT |
 | Wormhole audit (Halborn) | https://github.com/wormhole-foundation/wormhole/blob/main/audits/ |
 
 ---
