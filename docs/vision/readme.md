@@ -20,7 +20,7 @@ ZARO is the on-chain artifact of the **ZaroVerse** fictional universe — a tran
 - Not a yield product
 - Not a utility token
 - Not a governance token
-- Not a security under applicable law (independent BVI legal opinion by Drew Barnholtz, Esq.)
+- Not a security under applicable law
 - Not sold by the company — trading occurs only via third-party decentralized exchanges
 - Has no intrinsic value; the company makes no financial claims about it
 
@@ -109,7 +109,6 @@ All structural facts above are independently verifiable on-chain.
 |---|---|
 | Transparency report | [/docs/transparency](../transparency) |
 | Security profiles (per chain) | [/docs/security](../security) |
-| BVI legal opinion | [/docs/legal](../legal) |
 | CMY (White) Paper | [/docs/whitepaper](../whitepaper) |
 | Trademarks & USPTO filings | [/docs/trademarks](../trademarks) |
 | Founder messages | [/docs/founder-message](../founder-message) |

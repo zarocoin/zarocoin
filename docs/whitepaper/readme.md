@@ -133,9 +133,7 @@ Note: third-party trackers may flag large holding addresses as "non-circulating"
 
 ### Legal Classification
 
-Under BVI law: a cultural non-security collectible (Drew Barnholtz, Esq., October 2025). The CMY (White) Paper contains a full four-prong Howey Test analysis in Part V. ZARO fails the "efforts of others" prong definitively — post-renouncement, no controlling entity exists whose work determines the token's value. This is the same structural position as Bitcoin.
-
-Full legal opinion: [docs/legal](../legal/)
+Under BVI law: a cultural non-security collectible. The CMY (White) Paper contains a full four-prong Howey Test analysis in Part V. ZARO fails the "efforts of others" prong definitively: post-renouncement, no controlling entity exists whose work determines the token's value. This is the same structural position as Bitcoin.
 
 ### Jurisdiction
 
@@ -161,7 +159,6 @@ ZARO is backed by a live fictional universe under active development:
 | Document | Link |
 |---|---|
 | Security Profiles (per-chain) | [docs/security](../security/) |
-| Legal Opinion (BVI) | [docs/legal](../legal/) |
 | Transparency Report | [docs/transparency](../transparency/) |
 | Vision & Strategy | [docs/vision](../vision/) |
 | Founder Messages | [docs/founder-message](../founder-message/) |

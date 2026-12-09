@@ -11,7 +11,7 @@ Official documentation for ZARO — the on-chain artifact of the ZaroVerse ficti
 | [`whitepaper/`](./whitepaper/) | CMY (White) Paper — the canonical project document |
 | [`transparency/`](./transparency/) | Full on-chain launch history, LP locks, wallet records |
 | [`security/`](./security/) | Per-chain security profiles, audit references, Blockaid and GoPlus results |
-| [`legal/`](./legal/) | BVI legal opinion (non-security classification, Howey analysis) |
+| [`legal/`](./legal/) | Certificate of incorporation and legal documentation |
 | [`vision/`](./vision/) | Project overview — what ZARO is, how it's structured |
 | [`trademarks/`](./trademarks/) | USPTO filings and copyright registrations |
 | [`creator-guidelines/`](./creator-guidelines/) | IP usage guidelines for community creators |
