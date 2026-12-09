@@ -13,7 +13,7 @@ This repository is the canonical source of truth for the ZARO token. All contrac
 
 - A fixed-supply digital collectible
 - Renounced contract — owner is the zero address
-- Liquidity permanently locked or burned on every chain
+- Ethereum Uniswap V2 liquidity is locked at UNCX until 30 June 2281
 - The company does not sell ZARO; trading occurs only via third-party DEXes
 
 ### 1.1 Key Properties

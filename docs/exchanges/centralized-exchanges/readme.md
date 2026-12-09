@@ -16,7 +16,7 @@ ZARO is live and trading today across four decentralized exchanges on four chain
 | Meteora DLMM | Solana | [DexScreener](https://dexscreener.com/solana/3voEHD9BvxKSPVFhhTGweuuexcLEqf1PKd1i2h2CS9JT) |
 | Aerodrome (fallback) | Base | [DexScreener](https://dexscreener.com/base/0x55f0a6b67cae42f6a38f754ae7d814bcece1a80a) |
 
-Liquidity on Ethereum is permanently locked (255 years via UNCX). Base LP is permanently burned. Solana LP is permanently locked via Meteora.
+Ethereum Uniswap V2 liquidity is locked at UNCX until 30 June 2281.
 
 ---
 

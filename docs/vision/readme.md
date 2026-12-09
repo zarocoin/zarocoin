@@ -9,7 +9,7 @@ For the chronological record of every event since incorporation, see [zarocoin.x
 
 ## 1. What ZARO Is
 
-ZARO is a fixed-supply ERC-20 collectible deployed on Ethereum, bridged 1:1 to Base, BNB Chain, and Solana via audited bridges. Total supply is 1,000,000,000 — mathematically fixed by a renounced contract. The contract owner is the zero address. Liquidity is permanently locked or burned on every chain.
+ZARO is a fixed-supply ERC-20 collectible deployed on Ethereum, bridged 1:1 to Base, BNB Chain, and Solana via audited bridges. Total supply is 1,000,000,000 — mathematically fixed by a renounced contract. The contract owner is the zero address. Ethereum Uniswap V2 liquidity is locked at UNCX until 30 June 2281.
 
 ZARO is the on-chain artifact of the **ZaroVerse** fictional universe — a transmedia IP being developed by ZaroVerse Ltd.
 
