@@ -43,7 +43,6 @@ For exchange due diligence and listing inquiries:
 | **Category** | Cultural collectible / IP-backed digital artifact |
 | **Website** | https://www.zarocoin.xyz |
 | **CMY (White) Paper** | https://github.com/zarocoin/zarocoin/blob/main/docs/whitepaper/whitepaper.pdf |
-| **Legal Opinion** | https://github.com/zarocoin/zarocoin/tree/main/docs/legal |
 | **Security Docs** | https://github.com/zarocoin/zarocoin/tree/main/docs/security |
 | **CoinGecko** | https://www.coingecko.com/en/coins/zaro-coin |
 | **CoinMarketCap** | https://coinmarketcap.com/currencies/zaro-coin/ |

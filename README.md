@@ -71,9 +71,6 @@ This repo serves as a **documentation hub** for exchanges, partners, and the com
 - 🛡 **Security & Contracts:**
   [`/docs/security`](./docs/security)
 
-- ⚖️ **Legal Opinion (BVI):**
-  [`/docs/legal`](./docs/legal)
-
 - 🎨 **Creator Guidelines (Mascot & IP Usage):**
   [`/docs/creator-guidelines`](./docs/creator-guidelines)
 
@@ -185,8 +182,6 @@ Before opening a PR:
 **Trademarks (USPTO — pending):** 9 filings covering the ZARO word mark, logo, mascot, ZAROVERSE, MEMEWARS, ZAROVERSE MEMEWARS, ZaroLand, and ARC-7 — across apparel, toys, games, animation, retail, and theme park services. [→ View Trademarks](./docs/trademarks/)
 
 **Copyright:** US Copyright registered for the ZARO character (visual + narrative) and the ZaroVerse story/lore (Book 1 — The Yellow Spark). [→ View Trademarks](./docs/trademarks/)
-
-**Legal Opinion:** Independent BVI legal opinion by Drew Barnholtz, Esq. (October 2025) concludes that ZARO does not constitute a security under applicable law. [→ View Legal Opinion](./docs/legal/)
 
 **CMY (White) Paper:** Token mechanics, tokenomics, Howey analysis, IP foundation, and the ZaroVerse universe. [→ View CMY (White) Paper](./docs/whitepaper/)
 
