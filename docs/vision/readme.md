@@ -20,8 +20,7 @@ ZARO is the on-chain artifact of the **ZaroVerse** fictional universe — a tran
 - Not a yield product
 - Not a utility token
 - Not a governance token
-- Not a security under applicable law
-- Not sold by the company — trading occurs only via third-party decentralized exchanges
+- Not sold by the company, trading occurs only via third-party decentralized exchanges
 - Has no intrinsic value; the company makes no financial claims about it
 
 ---

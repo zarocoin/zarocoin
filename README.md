@@ -183,7 +183,7 @@ Before opening a PR:
 
 **Copyright:** US Copyright registered for the ZARO character (visual + narrative) and the ZaroVerse story/lore (Book 1 — The Yellow Spark). [→ View Trademarks](./docs/trademarks/)
 
-**CMY (White) Paper:** Token mechanics, tokenomics, Howey analysis, IP foundation, and the ZaroVerse universe. [→ View CMY (White) Paper](./docs/whitepaper/)
+**CMY (White) Paper:** Token mechanics, tokenomics, structural analysis, IP foundation, and the ZaroVerse universe. [→ View CMY (White) Paper](./docs/whitepaper/)
 
 **Structural facts:** Contract fully renounced — owner is the zero address. Ethereum LP locked 255 years via UNCX; old Base Aerodrome LP burned to 0x000…dEaD; active Base pool is Uniswap v3 ZARO/USDC (LP lock pending via UNCX); Solana LP locked with no expiry (Meteora). No controlling entity. No mint function accessible to any human key.
 
