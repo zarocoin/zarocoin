@@ -36,7 +36,7 @@ The launch was structured to leave no administrative control over the token in t
 - 0% transfer tax on every chain
 - Initial liquidity (300M ZARO + 6 ETH) seeded by the company and locked at UNCX until 30 June 2281
 - Contract ownership renounced to the zero address (post-launch transaction)
-- The founder acquired 195M ZARO from the company treasury at the public launch price via an on-chain OTC transaction — same price as anyone else paid on the open market
+- The founder acquired 195M ZARO from the company treasury at the pool's opening price via an on-chain OTC transaction, so the purchase did not move the pool price
 
 ---
 
@@ -67,7 +67,7 @@ Full founder bio: [zarocoin.xyz/founder](https://www.zarocoin.xyz/founder).
 
 ## 6. Supply and Liquidity
 
-ZARO has no allocations. No team, no VC, no vesting, no insider distribution. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price.
+ZARO has no team, VC or advisor allocation and no vesting. At launch ZaroVerse Ltd kept 505,000,000 ZARO (50.5%) in its treasury, with no lock or vesting. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price.
 
 Every ZARO that exists is in one of two categories:
 
@@ -77,7 +77,7 @@ Every ZARO that exists is in one of two categories:
 
 **The entire non-locked supply of ZARO has been paid for, in some cases twice.** After the December 2025 incident, the founder used his own money to reacquire ZARO from the Uniswap pool, and made a one-time personal offer on X, later closed, to buy ZARO from people who wanted to sell at the price they had paid. The founder's original 195M OTC position (acquired July 2025) was already paid for once at launch and paid for again during the response. See https://www.zarocoin.xyz/verify for the full record.
 
-The company does not sell ZARO. Holdings are not deployed for market-making or price activity.
+ZaroVerse Ltd does not offer Zaro Coin for sale to the public. Holdings are not deployed for market-making or price activity.
 
 Live circulating-supply data: [CoinGecko](https://www.coingecko.com/en/coins/zaro-coin) · [CoinMarketCap](https://coinmarketcap.com/currencies/zaro-coin/).
 
@@ -128,7 +128,7 @@ All structural facts above are independently verifiable on-chain.
 
 ## 11. Disclaimers
 
-ZARO is a digital collectible with no intrinsic value. The contract is fully renounced. The company does not sell ZARO. Trading occurs only on third-party decentralized exchanges. Nothing in this document constitutes financial, legal, or tax advice. Users are responsible for compliance with applicable law in their jurisdiction.
+ZARO is a digital collectible with no intrinsic value. The contract is fully renounced. ZaroVerse Ltd does not offer Zaro Coin for sale to the public. Trading occurs only on third-party decentralized exchanges. Nothing in this document constitutes financial, legal, or tax advice. Users are responsible for compliance with applicable law in their jurisdiction.
 
 ---
 

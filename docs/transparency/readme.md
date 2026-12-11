@@ -9,7 +9,7 @@ Current state is at the top. The full chronological record is below.
 | Field | Value |
 |---|---|
 | Total supply | 1,000,000,000 ZARO — fixed, no mint function |
-| Allocations | None. No team tokens, no VC round, no vesting schedule. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price |
+| Allocations | No team tokens, no VC round, no vesting schedule. At launch ZaroVerse Ltd kept 505,000,000 ZARO (50.5%) in its treasury, with no lock or vesting. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price |
 | Locked LP | 300,000,000 ZARO in Uniswap V2 ETH (UNCX, locked until 30 June 2281). Base Aerodrome ZARO/WETH LP burned to `0x000…dEaD` (permanent). Solana LP permanently locked, no expiry (Meteora DAMM v2). |
 | Active Base LP | ZARO/USDC 0.01% Uniswap v3 pool on Base (primary trading rail). Aerodrome ZARO/WETH pool active as fallback. |
 | Non-locked supply | ~700,000,000 ZARO — every token acquired through market-price transactions |
@@ -85,7 +85,7 @@ Contract ownership permanently renounced immediately after LP setup. Owner is no
 
 ### Founder Market-Price Acquisition — July 2025
 
-The founder of ZaroVerse Ltd (Shihab Khalil) purchased 195,000,000 ZARO from the company at 0.00000002 ETH per token — the same price publicly available on the Uniswap pool at that date. Payment was 3.9 ETH directly to the company wallet. No tokens were granted or allocated for free.
+The founder of ZaroVerse Ltd (Shihab Khalil) purchased 195,000,000 ZARO from the company at 0.00000002 ETH per token, the Uniswap pool's opening price. The purchase did not go through the pool, so it did not move the pool price; buying the same amount through the pool would have cost more, because each purchase from a pool raises its price. Payment was 3.9 ETH directly to the company wallet. No tokens were granted or allocated for free.
 
 - 3.9 ETH payment (founder → company): [TX on Etherscan](https://etherscan.io/tx/0x8bfec6c0fa1ebcf416bf1225bc55cef134b3190c38b2c6a79e94b7cb08d26e9d)
 - 195M ZARO received (company → founder): [TX on Etherscan](https://etherscan.io/tx/0x06a3c67288ef42e28fb4b0b6d7b56e6f80a09889f59e27dd78ecd26480681afd)

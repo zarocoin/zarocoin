@@ -14,7 +14,7 @@ This repository is the canonical source of truth for the ZARO token. All contrac
 - A fixed-supply digital collectible
 - Renounced contract — owner is the zero address
 - Ethereum Uniswap V2 liquidity is locked at UNCX until 30 June 2281
-- The company does not sell ZARO; trading occurs only via third-party DEXes
+- ZaroVerse Ltd does not offer Zaro Coin for sale to the public; trading occurs only via third-party DEXes
 
 ### 1.1 Key Properties
 
@@ -22,7 +22,7 @@ This repository is the canonical source of truth for the ZARO token. All contrac
 - ✅ Bridged to **Base** via OP Stack Standard Bridge — **primary low-cost trading rail** (Uniswap v3 ZARO/USDC 0.01%)
 - ✅ Bridged to **BNB Chain** and **Solana** via Wormhole — maintained for existing holders
 - ✅ No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price
-- ✅ No team or advisor allocation
+- ✅ No team or advisor allocation (At launch ZaroVerse Ltd kept 505,000,000 ZARO (50.5%) in its treasury, with no lock or vesting.)
 - ✅ No VC allocation
 - ✅ Initial Ethereum Uniswap V2 liquidity locked at UNCX until 30 June 2281
 - ✅ Ownership of the token contract renounced
@@ -193,7 +193,7 @@ Before opening a PR:
 
 - **ZARO** is an on-chain collectible tied to the ZaroVerse fictional universe, issued on Ethereum. It does **not** represent equity or ownership in ZaroVerse Ltd. or any affiliated entity.
 - ZARO is not offered or promoted as an investment contract. The contract is fully renounced and trading occurs only via third-party decentralized exchanges.
-- ZARO has no intrinsic value. The company does not sell ZARO.
+- ZARO has no intrinsic value. ZaroVerse Ltd does not offer Zaro Coin for sale to the public.
 
 Nothing in this repository or its linked documents constitutes financial, legal, or tax advice. Users, exchanges, and partners should perform their own due diligence and seek professional counsel where needed.
 
