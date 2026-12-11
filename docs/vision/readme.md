@@ -102,7 +102,7 @@ All structural facts above are independently verifiable on-chain.
 |---|---|
 | Transparency report | [/docs/transparency](../transparency) |
 | Security profiles (per chain) | [/docs/security](../security) |
-| The Yellow Prime Paper | [/docs/whitepaper](../whitepaper) |
+| Zaro Coin Whitepaper | [/docs/whitepaper](../whitepaper) |
 | Trademarks & USPTO filings | [/docs/trademarks](../trademarks) |
 | Founder messages | [/docs/founder-message](../founder-message) |
 
