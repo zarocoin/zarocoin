@@ -30,7 +30,7 @@ For exchange due diligence and listing inquiries:
 | **Symbol** | ZARO |
 | **Standard** | ERC-20 (Ethereum canonical) |
 | **Total Supply** | 1,000,000,000 ZARO (fixed — immutable) |
-| **Allocations** | None. No team, no VC, no vesting. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price |
+| **Allocations** | No team or VC allocation and no vesting. At launch ZaroVerse Ltd kept 505,000,000 ZARO (50.5%) in its treasury, with no lock or vesting. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price |
 | **Locked LP (ETH)** | 300,000,000 ZARO (Uniswap V2, locked at UNCX until 30 June 2281) |
 | **Live Circulating** | See [CoinGecko](https://www.coingecko.com/en/coins/zaro-coin) / [CoinMarketCap](https://coinmarketcap.com/currencies/zaro-coin/) |
 | **Supply note** | Non-locked supply has been paid for at market price. No pending unlock, no vesting cliff. See https://www.zarocoin.xyz/verify. |
@@ -39,7 +39,7 @@ For exchange due diligence and listing inquiries:
 | **Contract (Solana)** | `AbzXS6NfGvCtg5B1rqZ1JSfoDHkwTAeEYJkWkHhCe38W` |
 | **Contract (Base)** | `0x1d4CeA73e212829d06B9a774d2e06be9DEe5AAB0` |
 | **Ownership** | Fully renounced — owner = zero address |
-| **Launch Type** | Fair launch: no team allocation, no VC. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price |
+| **Launch Type** | No team allocation, no VC. No presale, no ICO, no public sale; the only sale was a one-time OTC purchase by the founder at the launch pool price |
 | **Launch Date** | June 29, 2025 |
 | **Category** | Cultural collectible / IP-backed digital artifact |
 | **Website** | https://www.zarocoin.xyz |
