@@ -99,12 +99,11 @@ All 1,000,000,000 ZARO were minted once, to the treasury of ZaroVerse Ltd, then 
 
 ## 5. Issuer and contact
 
-Zaro Coin was deployed in June 2025, while ZaroVerse Ltd was being formed. The company was incorporated in the British Virgin Islands in August 2025 (company number 2183451). Its founder is Shihab Khalil.
+Zaro Coin was deployed in June 2025, while ZaroVerse Ltd was being formed. The company was incorporated in the British Virgin Islands in August 2025.
 
 | | |
 |---|---|
-| Company | ZaroVerse Ltd, BVI, company number 2183451 |
-| Founder | Shihab Khalil |
+| Company | ZaroVerse Ltd, British Virgin Islands |
 | Token site | zarocoin.xyz |
 | Public documents | github.com/zarocoin/zarocoin |
 | Contact | core@zaroverse.com |
